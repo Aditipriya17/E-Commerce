@@ -32,3 +32,7 @@ Data is stored in memory and is lost when the app stops.
 - [ ] JWT authentication
 - [ ] Persistent database
 - [ ] Validation and tests
+
+## Contact
+
+Aditi Priya · [aditipriya@myyahoo.com](mailto:aditipriya@myyahoo.com)
